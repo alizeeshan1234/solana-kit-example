@@ -1,0 +1,21 @@
+{
+  "name": "solana-kit",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^25.0.9",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@solana-program/token-2022": "^0.6.1",
+    "@solana/kit": "^5.4.0"
+  }
+}
